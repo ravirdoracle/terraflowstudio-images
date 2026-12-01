@@ -60,4 +60,5 @@ The application generates infrastructure code; installing this release does not 
 - Regression run plus targeted reruns: 1,351 tests passed, including provider-backed Transit VPC mocked plans and five JavaScript UI state checks. Three optional checks were skipped because the external blueprint repository was not checked out.
 - Two documented baseline assertions remain: an outdated GCP page-label expectation and a test that expects eight private saved-customer fixtures excluded from clean builds.
 - Verified the real production Gunicorn HTTP entrypoint. No cloud resources were applied.
-- Native AMD64 build, source parity, authentication, archive identity and combined registry platforms are checked by the publishing workflow.
+- [ARM64 publishing](https://github.com/ravirdoracle/terraflowstudio-images/actions/runs/46700127615) and [native AMD64 publishing](https://github.com/ravirdoracle/terraflowstudio-images/actions/runs/46700588214) passed. AMD64 source parity, authentication, archive identity and both registry platforms were verified.
+- Anonymous registry access was verified. The versioned and `latest` tags resolve to the same multi-platform index: `sha256:77fff1dd9c21545847d9a9a11677965dd395c59328180dcb95771f8389185bc3`.
